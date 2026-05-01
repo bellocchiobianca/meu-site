@@ -1,0 +1,84 @@
+body{
+    background-color: black;
+    font-family: "Poppins", sans-serif;
+    color:white; 
+    text-align: center;
+    padding-top: 15px;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1{
+    font-size: 45px;
+    text-shadow: 
+        0 0 5px #7c3aed,
+        0 0 10px #7c3aed,
+        0 0 20px #7c3aed;
+}
+h2{
+    font-size:28px;
+}
+section{
+    display:block;
+}
+
+#foto img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;   
+    border: 3px solid #8f1bd2c3;
+    margin: 15px;
+    box-shadow: 
+        0 0 10px #7c3aed,
+        0 0 20px #7c3aed,
+        0 0 40px #7c3aed;
+}
+
+#foto img:hover{
+    box-shadow: 
+        0 0 10px #7c3aed,
+        0 0 20px #7c3aed,
+        0 0 40px #7c3aed,
+        0 0 60px #7c3aed;
+}
+
+#biografia h3, #projetos h3, #contatos h3 {
+    font-size: 20px;
+    padding-top: 15px;
+}
+
+#biografia p, #projetos ul {
+    text-align: left;
+    padding-bottom: 15px;
+}
+
+#contatos ul {
+    display:flex;
+    justify-content:space-around;
+    list-style: none;
+    padding: 15px 0px 100px 0px;
+}
+
+#contatos a {
+    color:white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 3px solid #8f1bd2c3;
+    border-radius: 8px;
+}
+
+#contatos a:hover {
+    background-color: #4b4b4bef;
+    color: white;
+    box-shadow: 0 0 15px #7c3aed;
+}
+
+footer {
+    font-size: 12px;
+    padding: 8px 0px 8px 0px;
+}
