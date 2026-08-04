@@ -47,16 +47,34 @@ section{
         0 0 60px #7c3aed;
 }
 
-#biografia h3, #projetos h3, #contatos h3 {
-    font-size: 20px;
+#biografia h3, #projetos h3, #contatos h3, #cursos h3  {
+    font-size: 22px;
     padding-top: 15px;
+
+}
+#cursos span, #projetos span{
+    font-size: 16px;
+    padding-top: 15px;
+    padding-left: 0;
+    text-align: left;
 }
 
-#biografia p, #projetos ul {
+#biografia p, #projetos summary, #projetos ul, #cursos summary, #cursos ul {
     text-align: left;
     padding-bottom: 15px;
 }
 
+#projetos ul{
+    list-style-type: none;
+}
+
+#projetos ul li a{
+    text-decoration: none;
+    color: white;
+}
+#projetos ul li a:hover{
+    text-decoration: underline;
+}
 #contatos ul {
     display:flex;
     justify-content:space-around;
